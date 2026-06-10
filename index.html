@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nail for Sea</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Nail for Sea 🌊</h1></header>
+    
+    <div class="search-container">
+        <input type="text" id="beachInput" placeholder="اكتب اسم الشاطئ في الجزائر...">
+        <button id="searchBtn">بحث وملاحة</button>
+    </div>
+
+    <div id="map"></div>
+
+    <div class="dashboard">
+        <div class="card"><h3>موقعي</h3><p id="coords">جاري الاتصال...</p></div>
+        <div class="card"><h3>حرارة البحر</h3><p id="temp">--</p></div>
+        <div class="card"><h3>حالة البحر</h3><p id="crowd">--</p></div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
